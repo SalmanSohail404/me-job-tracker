@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11T21:59:16.606068+00:00",
+  "generated_at": "2026-12-12T20:54:12.708437+00:00",
   "companies": [
     {
       "name": "Heavy Industries Taxila (HIT)",
       "category": "Defense & Heavy Engineering",
       "checked_url": "https://hit.gov.pk/careers/",
-      "status": "unreachable",
+      "status": "checked",
       "postings": [],
       "external_search": {
         "linkedin": "https://www.linkedin.com/jobs/search/?keywords=Heavy+Industries+Taxila+%28HIT%29+mechanical+engineer&location=Islamabad%2C+Pakistan",
@@ -81,7 +81,7 @@
     {
       "name": "Attock Cement Pakistan",
       "category": "Cement, Fertilizer & Energy",
-      "checked_url": "https://www.attockcement.com/human-resource/#1",
+      "checked_url": "https://www.attockcement.com/careers",
       "status": "checked",
       "postings": [],
       "external_search": {
@@ -225,13 +225,8 @@
       "name": "Devomech Solutions",
       "category": "Private Engineering & Manufacturing Firms",
       "checked_url": "https://www.devomech.com/careers",
-      "status": "matches_found",
-      "postings": [
-        {
-          "title": "Devomech Solutions Heads to electronica 2026 in Munich, GermanyMeet the Devomech team at Hall B4, Booth 169/10, from November 10–13, 2026, at Messe München, Germany. Devomech Solutions is preparing to showcase its engineering expertise at electronica 2026, one of the world’s leading international trad...",
-          "link": "https://devomech.com/news/devomech-solutions-heads-to-electronica-2026-in-munich-germany/"
-        }
-      ],
+      "status": "unreachable",
+      "postings": [],
       "external_search": {
         "linkedin": "https://www.linkedin.com/jobs/search/?keywords=Devomech+Solutions+mechanical+engineer&location=Islamabad%2C+Pakistan",
         "indeed": "https://pk.indeed.com/jobs?q=Devomech+Solutions+mechanical+engineer+intern&l=Islamabad"
@@ -240,8 +235,8 @@
     {
       "name": "Kozmek Engineering",
       "category": "Private Engineering & Manufacturing Firms",
-      "checked_url": "https://www.kozmek.com/",
-      "status": "homepage_only",
+      "checked_url": "https://www.kozmek.com/careers",
+      "status": "unreachable",
       "postings": [],
       "external_search": {
         "linkedin": "https://www.linkedin.com/jobs/search/?keywords=Kozmek+Engineering+mechanical+engineer&location=Islamabad%2C+Pakistan",
@@ -263,7 +258,7 @@
       "name": "Adams Fire Tech (Pvt) Ltd",
       "category": "Private Engineering & Manufacturing Firms",
       "checked_url": "https://www.adamsfiretech.com/careers",
-      "status": "checked",
+      "status": "unreachable",
       "postings": [],
       "external_search": {
         "linkedin": "https://www.linkedin.com/jobs/search/?keywords=Adams+Fire+Tech+%28Pvt%29+Ltd+mechanical+engineer&location=Islamabad%2C+Pakistan",
@@ -411,7 +406,7 @@
       "name": "Premier Tubular Inspection Services",
       "category": "MEP & HVAC Contractors",
       "checked_url": "https://www.premiertubular.com/careers",
-      "status": "checked",
+      "status": "unreachable",
       "postings": [],
       "external_search": {
         "linkedin": "https://www.linkedin.com/jobs/search/?keywords=Premier+Tubular+Inspection+Services+mechanical+engineer&location=Islamabad%2C+Pakistan",
@@ -454,8 +449,8 @@
     {
       "name": "MechioniX",
       "category": "Robotics & Automation Startups",
-      "checked_url": "https://www.mechionix.com/",
-      "status": "homepage_only",
+      "checked_url": "https://www.mechionix.com/careers",
+      "status": "checked",
       "postings": [],
       "external_search": {
         "linkedin": "https://www.linkedin.com/jobs/search/?keywords=MechioniX+mechanical+engineer&location=Islamabad%2C+Pakistan",
@@ -476,7 +471,7 @@
     {
       "name": "National Centre of Robotics and Automation (NCRA)",
       "category": "Robotics & Automation Startups",
-      "checked_url": "https://ncra.org.pk/",
+      "checked_url": "https://ncra.org.pk/careers",
       "status": "checked",
       "postings": [],
       "external_search": {
@@ -498,7 +493,7 @@
     {
       "name": "Davis Pharmaceutical Laboratories",
       "category": "Pharmaceutical & FMCG Manufacturing",
-      "checked_url": "https://davispharma.com/career/",
+      "checked_url": "https://www.davispharma.com/careers",
       "status": "checked",
       "postings": [],
       "external_search": {
@@ -531,8 +526,8 @@
     {
       "name": "Maxitech Pharma",
       "category": "Pharmaceutical & FMCG Manufacturing",
-      "checked_url": "https://www.maxitechpharma.com/",
-      "status": "homepage_only",
+      "checked_url": "https://www.maxitechpharma.com/careers",
+      "status": "unreachable",
       "postings": [],
       "external_search": {
         "linkedin": "https://www.linkedin.com/jobs/search/?keywords=Maxitech+Pharma+mechanical+engineer&location=Islamabad%2C+Pakistan",
@@ -564,8 +559,8 @@
     {
       "name": "KeyMech Designs",
       "category": "Startups & Smaller Tech/Engineering Firms",
-      "checked_url": "https://www.keymechdesigns.com/",
-      "status": "homepage_only",
+      "checked_url": "https://www.keymechdesigns.com/careers",
+      "status": "checked",
       "postings": [],
       "external_search": {
         "linkedin": "https://www.linkedin.com/jobs/search/?keywords=KeyMech+Designs+mechanical+engineer&location=Islamabad%2C+Pakistan",
@@ -608,8 +603,8 @@
     {
       "name": "Eastern Highway Company",
       "category": "Startups & Smaller Tech/Engineering Firms",
-      "checked_url": "https://www.easternhighway.com/",
-      "status": "homepage_only",
+      "checked_url": "https://www.easternhighway.com/careers",
+      "status": "checked",
       "postings": [],
       "external_search": {
         "linkedin": "https://www.linkedin.com/jobs/search/?keywords=Eastern+Highway+Company+mechanical+engineer&location=Islamabad%2C+Pakistan",
@@ -685,8 +680,8 @@
     {
       "name": "Capital Solar Engineering",
       "category": "Solar & Renewable Energy",
-      "checked_url": "https://www.capitalsolar.com.pk/",
-      "status": "homepage_only",
+      "checked_url": "https://www.capitalsolar.com.pk/careers",
+      "status": "checked",
       "postings": [],
       "external_search": {
         "linkedin": "https://www.linkedin.com/jobs/search/?keywords=Capital+Solar+Engineering+mechanical+engineer&location=Islamabad%2C+Pakistan",
